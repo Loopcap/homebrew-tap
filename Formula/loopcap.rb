@@ -1,8 +1,8 @@
 class Loopcap < Formula
   desc "Local proxy that meters LLM token spend and stops runaway agent loops"
   homepage "https://github.com/Loopcap/loopcap"
-  url "https://registry.npmjs.org/loopcap/-/loopcap-0.1.0.tgz"
-  sha256 "be694349f0558059154144aa3be9404b75e735231133a9386a56bf4710260001"
+  url "https://registry.npmjs.org/loopcap/-/loopcap-0.2.0.tgz"
+  sha256 "4b37ff79a47872baafed9ef308b67cbdb9dc8b6dff39aadab67c665d31ab2630"
   license "MIT"
 
   depends_on "node"
